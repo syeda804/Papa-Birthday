@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Wish for Papa</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="particles-js"></div>
+    <div class="floating-hearts" id="floatingHearts"></div>
+    <div class="petals" id="petalsContainer"></div>
+
+    <div class="container">
+        <div class="progress-bar">
+            <div class="progress" id="progressBar"></div>
+        </div>
+
+        <!-- Step 1: Greeting -->
+        <div class="step" id="step1">
+            <h1>Happy Birthday, Papa! 🎉</h1>
+            <p>I’ve created something special just for you.</p>
+            <p>Are you ready to begin this journey of love and memories?</p>
+            <button class="btn" onclick="nextStep()">Open Your Gift</button>
+        </div>
+
+        <!-- Step 2: Name Input -->
+        <div class="step" id="step2">
+            <h2>Let’s Make This Personal</h2>
+            <p>What’s the name of the most amazing Dad in the world?</p>
+            <input type="text" class="name-input" id="nameInput" placeholder="Enter your name">
+            <button class="btn" onclick="saveName()">Continue</button>
+        </div>
+
+        <!-- Step 3: Heart Animation -->
+        <div class="step" id="step3">
+            <h2>For You, <span id="displayName">Papa</span></h2>
+            <p>Click on the heart — every beat is filled with my love and gratitude for you, Papa!</p>
+            <div class="heart" id="interactiveHeart" onclick="createHearts()"></div>
+            <div id="heartMessage" class="message-box">
+                <p>Every beat of my heart is full of gratitude for you, <span id="heartName">Papa</span>.</p>
+            </div>
+            <button class="btn" onclick="nextStep()">Continue to Your Message</button>
+        </div>
+
+
+        <!-- Step 4: Birthday Message -->
+        <div class="step" id="step4">
+            <h2>My Special Message For You</h2>
+            <div id="typedMessage" class="message-box">
+                <p class="typing-effect" id="typingText"></p>
+            </div>
+            <button class="btn" onclick="nextStep()">See Your Surprise</button>
+        </div>
+
+        <!-- Step 5: Memory Lane -->
+        <div class="step" id="step5">
+            <h2>Our Special Moments</h2>
+            <p>Some memories with you that I’ll always cherish…</p>
+            <div class="memory-container">
+                <div class="polaroid">
+                    <img src="images/download (4).jpeg" alt="Memory 1"
+                        style="width:250px;height:auto;">
+                    <div class="polaroid-caption">Quality Time Together</div>
+                </div>
+                <div class="polaroid">
+                    <img src="images/download.jpeg" alt="Memory 2"
+                        style="width:250px;height:auto;">
+                    <div class="polaroid-caption">Laughing Moments</div>
+                </div>
+            </div>
+            <button class="btn" onclick="nextStep()">Your Final Surprise</button>
+        </div>
+
+        <!-- Step 6: Final Wish -->
+        <div class="step" id="step6">
+            <h1>🎂 Happy Birthday, <span id="finalName">Papa 💙</span>! 🎉</h1>
+            <p>✨ May your day be filled with health, happiness, and countless blessings. ✨</p>
+            <p>🌟 You are my strength, my guide, and my biggest inspiration. 🌟</p>
+            <p>💌 Thank you for always being there — your love means everything to me. 💌</p>
+            <div class="signature">“Forever your loving daughter ❤️"</div>
+ 
+             <audio id="birthdayAudio" src="Happy birthday.mp3" preload="auto"></audio>
+
+             <button class="btn" onclick="playBirthdaySong()">🎵 Play Birthday Song</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
